@@ -9,7 +9,7 @@ Welcome to the GetCrashed wiki!
   * -https://developer.mozilla.org/en-US/docs/Web/API/Accelerometer-
   * https://developer.mozilla.org/en-US/docs/Web/API/DeviceMotionEvent/DeviceMotionEvent
   * https://developer.mozilla.org/en-US/docs/Web/API/DeviceAcceleration
-*SMS Api: https://developer.nexmo.com/messaging/sms/overview/java
+* SMS Api: https://developer.nexmo.com/messaging/sms/overview/java
 
 # Weiteres
 
