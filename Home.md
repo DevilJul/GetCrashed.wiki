@@ -20,3 +20,5 @@ Welcome to the GetCrashed wiki!
 * Endposition: Y ~1G (+-)
 * Änderung: starker Abbruch der Geschwindkeit
 * Barometer: Höhenänderung von ~1 Meter
+
+* Notfall-Fax - SMS Template: https://www.polizei-bw.de/wp-content/uploads/2016/10/notfall_fax112.pdf
