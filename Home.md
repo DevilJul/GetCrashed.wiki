@@ -21,3 +21,5 @@ Welcome to the GetCrashed wiki!
 * Endposition: Y ~1G (+-)
 * Änderung: starker Abbruch der Geschwindkeit
 * Barometer: Höhenänderung von ~1 Meter
+
+* Unterschied liegen-stehen: Differenz zwischen x und y (x=y -> stehen, diff(x,y) > 0,5 -> liegen)
