@@ -7,9 +7,13 @@ Welcome to the GetCrashed wiki!
 * Testdaten: https://github.com/cobi-bike/DevKit-Simulator/tree/master/tracks
 * Accelerometer API: https://developer.mozilla.org/en-US/docs/Web/API/Accelerometer
 
+# Weiteres
+
+* Licht- und Tonsignal wenn Handy von Halterung fällt um es wieder zu finden
 
 # Erkennung von Unfall
 
 * Endposition: Keine Geschwindigkeit (X + Y + Z = ~1G)
 * Endposition: Y ~1G (+-)
-* Starker Abbruch der Geschwindkeit
+* Änderung: starker Abbruch der Geschwindkeit
+* Barometer: Höhenänderung von ~1 Meter
