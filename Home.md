@@ -5,7 +5,10 @@ Welcome to the GetCrashed wiki!
 * Cobi.js: https://cobi-bike.github.io/COBI.js/
 * Demo: https://codepen.io/cobi-bike/pen/VzBOqp?editors=0011
 * Testdaten: https://github.com/cobi-bike/DevKit-Simulator/tree/master/tracks
-* Accelerometer API: https://developer.mozilla.org/en-US/docs/Web/API/Accelerometer
+* Accelerometer API: 
+  * -https://developer.mozilla.org/en-US/docs/Web/API/Accelerometer-
+  * https://developer.mozilla.org/en-US/docs/Web/API/DeviceMotionEvent/DeviceMotionEvent
+  * https://developer.mozilla.org/en-US/docs/Web/API/DeviceAcceleration
 
 # Weiteres
 
