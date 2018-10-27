@@ -10,13 +10,6 @@ Welcome to the GetCrashed wiki!
 
 # Erkennung von Unfall
 
-* Endposititon:
-** Keine Geschwindigkeit (X + Y + Z = ~1G)
-** 
-
-** Starker Abbruch der Geschwindkeit
-
-** Y: Permanenter starker Ausschlag (~1G +-) => Fahrrad liegt (mit Lenker gerade), wird nicht mehr bewegt 
-** X: Permanenter starker Ausschlag (~1G +-) => Fahrrad liegt (mit Lenker gedreht), wird nicht mehr bewegt 
-** X+Y: ~1G
-** Gegenprüfen mit Z: Darf sich auch nicht ändern
+* Endposition: Keine Geschwindigkeit (X + Y + Z = ~1G)
+* Endposition: Y ~1G (+-)
+* Starker Abbruch der Geschwindkeit
